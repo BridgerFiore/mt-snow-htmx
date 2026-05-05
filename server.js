@@ -1,10 +1,10 @@
 import express from "express"
 import dotenv from "dotenv"
-import skiAreas from "./data/skiAreas.js"
+import skiAreas from "./functions/data/skiareas.js"
 import {
   fetchAllWeather,
   saveAllWeatherToFirestore
-} from "./services/weather.js"
+} from "./functions/services/weather.js"
 
 dotenv.config()
 

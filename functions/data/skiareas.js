@@ -1,4 +1,4 @@
-export default [
+module.exports = [
   {
     id: "bigsky",
     name: "Big Sky Resort",
@@ -45,7 +45,7 @@ export default [
     id: "redlodge",
     name: "Red Lodge Mountain",
     location: { city: "Red Lodge", state: "MT" },
-    latitude: 45.1900,
+    latitude: 45.19,
     longitude: -109.3367
   },
   {
@@ -73,15 +73,15 @@ export default [
     id: "whitefish",
     name: "Whitefish Mountain Resort",
     location: { city: "Whitefish", state: "MT" },
-    latitude: 48.4800,
+    latitude: 48.48,
     longitude: -114.3575
   },
   {
     id: "turner",
     name: "Turner Mountain",
     location: { city: "Libby", state: "MT" },
-    latitude: 48.5800,
-    longitude: -115.4300
+    latitude: 48.58,
+    longitude: -115.43
   },
   {
     id: "tetonpass",
@@ -94,8 +94,8 @@ export default [
     id: "bearpaw",
     name: "Bear Paw Ski Bowl",
     location: { city: "Havre", state: "MT" },
-    latitude: 48.3220,
-    longitude: -109.8630
+    latitude: 48.322,
+    longitude: -109.863
   },
   {
     id: "maverick",

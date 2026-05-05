@@ -1,6 +1,9 @@
-import { db } from "./firebaseAdmin.js"
+const fetch = require("node-fetch")
+const admin = require("./firebaseAdmin")
 
-export async function fetchWeatherForArea(area) {
+const db = admin.firestore()
+
+async function fetchWeatherForArea(area) {
   const params = new URLSearchParams({
     latitude: area.latitude,
     longitude: area.longitude,
@@ -24,14 +27,20 @@ export async function fetchWeatherForArea(area) {
   }
 }
 
-export async function fetchAllWeather(areas) {
+async function fetchAllWeather(areas) {
   return Promise.all(areas.map(fetchWeatherForArea))
 }
 
-export async function saveAllWeatherToFirestore(areas) {
+async function saveAllWeatherToFirestore(areas) {
   const data = await fetchAllWeather(areas)
 
   for (const area of data) {
     await db.collection("weather").doc(area.id).set(area)
   }
+}
+
+module.exports = {
+  fetchWeatherForArea,
+  fetchAllWeather,
+  saveAllWeatherToFirestore
 }
